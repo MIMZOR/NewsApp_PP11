@@ -1,0 +1,71 @@
+﻿<Window x:Class="NewsApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Новостное приложение - Вход" Height="450" Width="400"
+        Background="#f0f4f8" FontFamily="Segoe UI"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize" Icon="/channels4_profile.jpg">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#2196F3"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="5" 
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#1976D2"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style TargetType="TextBox">
+            <Setter Property="Padding" Value="8,5"/>
+            <Setter Property="BorderBrush" Value="#90CAF9"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="FontSize" Value="14"/>
+        </Style>
+
+        <Style TargetType="PasswordBox">
+            <Setter Property="Padding" Value="8,5"/>
+            <Setter Property="BorderBrush" Value="#90CAF9"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="FontSize" Value="14"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Border Background="White" CornerRadius="10" Margin="30" Padding="30"
+                BorderBrush="#BBDEFB" BorderThickness="1">
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Text="ВХОД" FontSize="24" FontWeight="Bold" 
+                           Foreground="#2196F3" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <TextBlock Text="Логин" FontWeight="SemiBold" Margin="0,5"/>
+                <TextBox x:Name="LoginBox" Margin="0,0,0,15"/>
+
+                <TextBlock Text="Пароль" FontWeight="SemiBold" Margin="0,5"/>
+                <PasswordBox x:Name="PasswordBox" Margin="0,0,0,20"/>
+
+                <Button Content="Войти" Click="Login_Click" 
+                        Background="#4CAF50" Height="35" FontSize="16"/>
+                <Button Content="Регистрация" Click="Register_Click" 
+                        Background="#FF9800" Height="35" FontSize="16"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

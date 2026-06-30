@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Picture.png" />
+    <None Remove="world-news-flat-icon-news-symbol-logo-illustration-business-concept-simple-flat-pictogram-on-isolated-background-vector.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.10-preview.5.26302.115" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.10-preview.5.26302.115" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="channels4_profile.jpg" />
+    <Resource Include="Picture.png" />
+    <Resource Include="world-news-flat-icon-news-symbol-logo-illustration-business-concept-simple-flat-pictogram-on-isolated-background-vector.jpg" />
+  </ItemGroup>
+
+</Project>
